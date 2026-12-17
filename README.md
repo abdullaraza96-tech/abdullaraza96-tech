@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I am Abdulla Raza 👋
 
-<!--
-**abdullaraza96-tech/abdullaraza96-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Data Analyst | SQL · Power BI · Python · Excel
 
-Here are some ideas to get you started:
+I turn raw data into clear dashboards and simple answers.
+Entry-level data analyst, trained at Rays Edutech, Patna (Sep 2025 – May 2026).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## What I do
+
+- **SQL** — joins, aggregations, subqueries, window functions
+- **Power BI** — DAX, Power Query, star schema, KPI dashboards
+- **Python** — Pandas, NumPy, Matplotlib, Seaborn
+- **Excel** — PivotTables, XLOOKUP, clean reports
+
+## Proof of work
+
+- 🏆 LeetCode **SQL50** badge · 500+ problems solved
+- 🎓 HackerRank **SQL (Intermediate)** certificate
+- 📊 8 sample dashboard projects — Rapido, BMW, Uber, Starbucks, Blinkit, E-commerce, Superstore
+
+## Find me
+
+- 💼 LinkedIn: https://www.linkedin.com/in/abdulla-raza-0b84191ba/
+- 📸 Instagram: https://www.instagram.com/aspire_coding/
+- 🟢 Fiverr: https://www.fiverr.com/abdulla_raza01
+- 📲 WhatsApp Channel (daily data tip + quiz): https://whatsapp.com/channel/0029Vb9SmiWFsn0aX5wM2E3G
+- 🌐 Website: http://abdullaraza.cv
+
+---
+
+*Sample projects are labelled as sample. Real code, real result, simple English.*
